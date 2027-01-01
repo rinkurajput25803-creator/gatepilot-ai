@@ -1,0 +1,12 @@
+services:
+  gatepilot:
+    build: .
+    ports:
+      - '127.0.0.1:8000:8000'
+    volumes:
+      - learning-data:/app/data
+    environment:
+      AI_PROVIDER: offline
+      ENABLE_SCHEDULER: '0'
+volumes:
+  learning-data:

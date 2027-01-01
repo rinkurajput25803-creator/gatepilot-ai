@@ -1,0 +1,3 @@
+# Security and privacy
+
+This is a local development application, not hardened for internet deployment. Bind the server to `127.0.0.1`. Use unique local account passwords. Do not commit personal data, databases, PDFs, exports, environment configuration or credentials. `.gitignore` protects typical local paths, but inspect staged files and Git history before publication. If a credential is shared or committed, revoke it at the provider; deleting a file alone does not make an exposed credential safe. The repository ships no real credentials or student records. Optional AI services may process prompts and documents; use offline mode for private materials. Report vulnerabilities privately rather than posting secrets in public issues.

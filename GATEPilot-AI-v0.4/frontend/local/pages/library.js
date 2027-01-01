@@ -1,0 +1,5 @@
+// Knowledge Base page renderer
+export default async function render(ctx,p){
+const {api,el,esc,fmt,pct,icon,card,metric,bar,taskList,topicSelect,masteryRows,activityChart,topics,sourceHtml}=ctx;
+const docs=await api('/documents');return `<div class="library-layout"><aside>${card('Upload study notes',`<p class="muted">Text PDFs up to 10 MiB. Local keyword retrieval with page citations; An optional configured AI provider can answer from the excerpts.</p><input id="file" type="file" accept="application/pdf"><p></p><button id="upload" class="primary">Upload PDF</button>`)+card('Documents',docs.length?docs.map(d=>`<div class="task row spread"><span>${esc(d.name)} · ${d.pages} pages</span><button data-delete-doc="${d.id}" class="danger">Delete</button></div>`).join(''):'<p class="muted">No documents uploaded.</p>')}</aside><section>${card('Search / ask PDF',`<textarea id="query" placeholder="Ask a question about your notes"></textarea><button id="searchDoc">Retrieve</button><div id="docResult"></div>`)}</section></div>`
+}

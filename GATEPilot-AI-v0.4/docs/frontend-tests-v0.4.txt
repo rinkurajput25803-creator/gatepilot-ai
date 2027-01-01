@@ -1,0 +1,70 @@
+TAP version 13
+# Subtest: authentication screen contains accessible form and original branding
+ok 1 - authentication screen contains accessible form and original branding
+  ---
+  duration_ms: 54.118714
+  type: 'test'
+  ...
+# Subtest: dashboard renders real task, countdown and empty-state data
+ok 2 - dashboard renders real task, countdown and empty-state data
+  ---
+  duration_ms: 2.6247
+  type: 'test'
+  ...
+# Subtest: activity chart displays actual counts and escapes labels
+ok 3 - activity chart displays actual counts and escapes labels
+  ---
+  duration_ms: 0.922088
+  type: 'test'
+  ...
+# Subtest: practice and mock pages respect offline status and close field layout
+ok 4 - practice and mock pages respect offline status and close field layout
+  ---
+  duration_ms: 4.646077
+  type: 'test'
+  ...
+# Subtest: all ten navigation labels and current page are rendered
+ok 5 - all ten navigation labels and current page are rendered
+  ---
+  duration_ms: 15.282143
+  type: 'test'
+  ...
+# Subtest: route documents have distinct titles and feature modules
+ok 6 - route documents have distinct titles and feature modules
+  ---
+  duration_ms: 0.912314
+  type: 'test'
+  ...
+# Subtest: curriculum page displays selectable detail drawer and escapes topic names
+ok 7 - curriculum page displays selectable detail drawer and escapes topic names
+  ---
+  duration_ms: 1.764225
+  type: 'test'
+  ...
+# Subtest: report uses assessed and unassessed subject evidence
+ok 8 - report uses assessed and unassessed subject evidence
+  ---
+  duration_ms: 1.613294
+  type: 'test'
+  ...
+# Subtest: assessment results include real selected answers and negative marks
+ok 9 - assessment results include real selected answers and negative marks
+  ---
+  duration_ms: 2.375138
+  type: 'test'
+  ...
+# Subtest: saved assessment state differentiates zero, unchecked and multi-select responses
+ok 10 - saved assessment state differentiates zero, unchecked and multi-select responses
+  ---
+  duration_ms: 3.186247
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 227.012454

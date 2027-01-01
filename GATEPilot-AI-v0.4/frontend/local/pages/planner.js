@@ -1,0 +1,5 @@
+// Study Planner page renderer
+export default async function render(ctx,p){
+const {api,el,esc,fmt,pct,icon,card,metric,bar,taskList,topicSelect,masteryRows,activityChart,topics,sourceHtml}=ctx;
+const tasks=await api('/planner/all');const groups=Map.groupBy?Map.groupBy(tasks,t=>t.day):new Map([...new Set(tasks.map(t=>t.day))].map(day=>[day,tasks.filter(t=>t.day===day)]));return `<div class="page-toolbar"><div><h2>Study calendar</h2><small>Build your next learning cycle.</small></div><div class="row"><button id="day">Today</button><button id="week">7 days</button><button id="month">30 days</button><button id="regenerate" class="primary">Rebuild week</button><button id="reschedule">Reschedule missed</button></div></div><div class="calendar-board">${[...groups].map(([day,items])=>`<section class="card day-column"><div class="row spread"><h3>${esc(day)}</h3><span class="tag">${items.reduce((n,t)=>n+t.minutes,0)} min</span></div>${taskList(items)}</section>`).join('')||'<p class="muted">Generate a plan to start.</p>'}</div>`
+}

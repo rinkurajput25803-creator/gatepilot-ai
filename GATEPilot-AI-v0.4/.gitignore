@@ -1,0 +1,34 @@
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Local learning data and exports
+/data/*
+!/data/.gitkeep
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite*
+*-export.json
+# Python and JS environments
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+node_modules/
+dist/
+coverage/
+# Local tooling
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+# Retrieved private content and local vector indexes
+uploads/
+*.faiss
+*.index

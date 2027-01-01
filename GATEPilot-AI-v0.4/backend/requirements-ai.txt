@@ -1,0 +1,4 @@
+-r requirements.txt
+google-genai>=1,<4
+langgraph>=0.6,<2
+APScheduler>=3.10,<4

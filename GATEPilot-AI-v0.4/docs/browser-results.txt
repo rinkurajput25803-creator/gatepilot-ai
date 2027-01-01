@@ -1,0 +1,4 @@
+Browser smoke test attempted on 2026-12-31.
+Uvicorn started and /api/health returned 200. System Chromium launched.
+Playwright page.goto failed: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8765/.
+No browser workflow checks passed. No attempt was made to bypass the administrator policy.
